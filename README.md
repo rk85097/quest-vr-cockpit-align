@@ -4,6 +4,10 @@ Line up your MSFS 2024 cockpit with your real controls. Save your seat once and 
 
 **You’ll need** MSFS 2024 working in VR on 64-bit Windows, a Quest 3 with passthrough, Virtual Desktop and a USB data cable.
 
+<p align="center">
+  <img src="docs/vr-cockpit-align.gif" alt="VR Cockpit Auto-Alignment Demo" width="100%">
+</p>
+
 [First setup](#first-setup) · [Every flight](#every-flight) · [Troubleshooting](#troubleshooting)
 
 ## First setup
