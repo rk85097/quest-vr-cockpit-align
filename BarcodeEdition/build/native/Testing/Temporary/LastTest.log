@@ -1,0 +1,21 @@
+Start testing: Dec 03 17:47 Jerusalem Standard Time
+----------------------------------------------------------
+1/1 Testing: alignment
+1/1 Test: alignment
+Command: "C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/Release/AlignmentTests.exe"
+Directory: C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native
+"alignment" start time: Dec 03 17:47 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+Transparent fake-frame incremental ms, median 2.03125e-05, p95 2.34375e-05, p99 3.28125e-05 (1000 paired batches x 64).
+Paired fake-frame incremental ms, median 8.90625e-05, p95 9.0625e-05, p99 9.21875e-05 (1000 paired batches x 64).
+12421 checks passed
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"alignment" end time: Dec 03 17:47 Jerusalem Standard Time
+"alignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 17:47 Jerusalem Standard Time

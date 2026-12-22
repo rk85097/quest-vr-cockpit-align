@@ -1,0 +1,10 @@
+^C:\USERS\KRONE\ONEDRIVE\DESKTOP\MSFS 2024\COCKPITALIGNTOOL\BARCODEEDITION\BUILD\NATIVE\CMAKEFILES\E2247A84A6A50B2AF5DED29ACB5E871B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool" "-BC:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CockpitAlignQR.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,9 @@
+Waiting for OpenXR layer   |   VR Cockpit Align
+
+Aircraft: 737-800 PAX BW HD   |   Runtime: VirtualDesktopXR (Bundled) (configured)   |   VR entry: 0   |   Tracking: waiting
+
+Calibration: physically verified 2026-11-29T22:49:03Z
+6 of 7   ?   Verify two new VR entries
+
+Exit and re-enter VR, changing head yaw, seat position and height. Compare several panel points. Verified entries: 0 of 2.
+Room coordinates changed after dock capture without a usable transform. The estimate expired. Use seated alignment if this repeats.

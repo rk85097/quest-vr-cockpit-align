@@ -1,0 +1,41 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- Configuring done (0.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+MSBuild version 17.14.14+a129329f1 for .NET Framework
+
+  Checking File Globs
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/AlignmentTests.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/AlignmentTests.exp
+  AlignmentTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\AlignmentTests.exe
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitSimClient.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitSimClient.exp
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitAlignLayer.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitAlignLayer.exp
+  CockpitSimClient.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitSimClient.dll
+  PackageTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\PackageTests.exe
+  CockpitAlignLayer.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitAlignLayer.dll
+  UiTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\UiTests.exe
+  WorkflowTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\WorkflowTests.exe
+  Generating C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/MSFS-Package/vr-cockpit-align-panel.zip
+  vr-cockpit-align-panel.zip 3ca51a54c2a1082eae34e9a1fad8de7c777df9fe55df266d55bc48718318f995
+  Generating package/Release/payload.rc
+  VRCockpitAlign.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\VRCockpitAlign.exe
+Internal ctest changing into directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+Test project C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+    Start 1: toolbar
+1/5 Test #1: toolbar ..........................   Passed    0.05 sec
+    Start 2: alignment
+2/5 Test #2: alignment ........................   Passed    0.06 sec
+    Start 3: workflow
+3/5 Test #3: workflow .........................   Passed    0.10 sec
+    Start 4: desktop
+4/5 Test #4: desktop ..........................   Passed    2.28 sec
+    Start 5: installer
+5/5 Test #5: installer ........................   Passed    0.39 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   2.89 sec
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          3CE36F55601E6231FBDC692FA3421288DA1FF249167D2CA9DE56065B3E22C54C       C:\Users\krone\OneDrive\Desktop\…
+

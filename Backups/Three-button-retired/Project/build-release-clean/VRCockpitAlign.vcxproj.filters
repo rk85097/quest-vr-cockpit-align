@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\src\app\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-release-clean\CMakeFiles\b49d9a42092f01267985f3a22e383606\payload.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-release-clean\package\Debug\payload.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-release-clean\package\Release\payload.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-release-clean\package\MinSizeRel\payload.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-release-clean\package\RelWithDebInfo\payload.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D462B4A3-8517-33B3-9DA4-2B74E197A988}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{48C764B2-0656-3450-A11D-188C910629B4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,30 @@
+^C:\USERS\KRONE\ONEDRIVE\DESKTOP\COCKPITALIGNTOOL\BUILD-VERIFIED\CMAKEFILES\AC34A909AE50021FF34AC12F97BE1031\VR-COCKPIT-ALIGN-PANEL.ZIP.RULE
+setlocal
+C:\Users\krone\AppData\Local\Programs\Python\Python311\python.exe -B C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/scripts/BuildPanel.py
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KRONE\ONEDRIVE\DESKTOP\COCKPITALIGNTOOL\BUILD-VERIFIED\CMAKEFILES\FD878AF57270D6BFCC51B4BE7D554580\PAYLOAD.RC.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DDLL=C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitAlignLayer.dll -DCLIENT=C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitSimClient.dll "-DCRT=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT" -DDEST=C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/package/Release -DSRC=C:/Users/krone/OneDrive/Desktop/CockpitAlignTool -P C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/scripts/Embed.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KRONE\ONEDRIVE\DESKTOP\COCKPITALIGNTOOL\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/krone/OneDrive/Desktop/CockpitAlignTool -BC:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified --check-stamp-file C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

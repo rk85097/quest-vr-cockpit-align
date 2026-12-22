@@ -1,0 +1,20 @@
+LIBRARY CockpitSimClient
+EXPORTS
+    CockpitListenSpace
+    SimConnect_Open
+    SimConnect_CallCommBusEvent
+    SimConnect_SubscribeToCommBusEvent
+    SimConnect_MapClientEventToSimEvent
+    SimConnect_AddClientEventToNotificationGroup
+    SimConnect_SetInputGroupPriority
+    SimConnect_MapInputEventToClientEvent_EX1
+    SimConnect_SetInputGroupState
+    SimConnect_Close
+    SimConnect_AddToDataDefinition
+    SimConnect_RequestDataOnSimObject
+    SimConnect_SetDataOnSimObject
+    SimConnect_SubscribeToSystemEvent
+    SimConnect_RequestSystemState
+    SimConnect_GetNextDispatch
+    SimConnect_GetLastSentPacketID
+

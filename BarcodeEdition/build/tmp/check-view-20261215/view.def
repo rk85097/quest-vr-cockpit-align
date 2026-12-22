@@ -1,0 +1,10 @@
+LIBRARY view
+EXPORTS
+    SimConnect_Open
+    SimConnect_Close
+    SimConnect_AddToDataDefinition
+    SimConnect_RequestDataOnSimObject
+    SimConnect_RequestSystemState
+    SimConnect_GetNextDispatch
+    SimConnect_CameraGet
+    SimConnect_CameraGetStatus

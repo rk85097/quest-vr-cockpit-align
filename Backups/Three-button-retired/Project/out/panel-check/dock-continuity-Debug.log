@@ -1,0 +1,33 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- Configuring done (0.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+MSBuild version 17.14.14+a129329f1 for .NET Framework
+
+  Checking File Globs
+  CockpitSimClient.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\CockpitSimClient.dll
+  CockpitAlignLayer.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\CockpitAlignLayer.dll
+  PackageTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\PackageTests.exe
+  workflow.cpp
+  UiTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\UiTests.exe
+  AlignmentTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\AlignmentTests.exe
+  Generating package/Debug/payload.rc
+  main.cpp
+  WorkflowTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\WorkflowTests.exe
+  VRCockpitAlign.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\Debug\VRCockpitAlign.exe
+Internal ctest changing into directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+Test project C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+    Start 1: toolbar
+1/5 Test #1: toolbar ..........................   Passed    0.06 sec
+    Start 2: alignment
+2/5 Test #2: alignment ........................   Passed    0.61 sec
+    Start 3: workflow
+3/5 Test #3: workflow .........................   Passed    0.22 sec
+    Start 4: desktop
+4/5 Test #4: desktop ..........................   Passed    2.49 sec
+    Start 5: installer
+5/5 Test #5: installer ........................   Passed    0.92 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   4.31 sec

@@ -1,0 +1,83 @@
+251 INFO: PyInstaller: 6.16.0, contrib hooks: 2026.10
+251 INFO: Python: 3.11.9
+267 INFO: Platform: Windows-10-10.0.26300-SP0
+267 INFO: Python environment: C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\venv
+267 INFO: wrote C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\CockpitQR.spec
+271 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build',
+ 'C:\\Users\\krone\\AppData\\Local\\Programs\\Python\\Python311\\python311.zip',
+ 'C:\\Users\\krone\\AppData\\Local\\Programs\\Python\\Python311\\DLLs',
+ 'C:\\Users\\krone\\AppData\\Local\\Programs\\Python\\Python311\\Lib',
+ 'C:\\Users\\krone\\AppData\\Local\\Programs\\Python\\Python311',
+ 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv',
+ 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages',
+ 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition',
+ 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodePOC']
+799 INFO: Appending 'datas' from .spec
+800 INFO: checking Analysis
+810 INFO: Building because C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\vr-cockpit-align-qr.zip changed
+810 INFO: Looking for Python shared library...
+810 INFO: Using Python shared library: C:\Users\krone\AppData\Local\Programs\Python\Python311\python311.dll
+810 INFO: Running Analysis Analysis-00.toc
+810 INFO: Target bytecode optimization level: 0
+811 INFO: Initializing module dependency graph...
+811 INFO: Initializing module graph hook caches...
+821 INFO: Analyzing modules for base_library.zip ...
+1789 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+1834 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+2883 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3748 INFO: Caching module dependency graph...
+3766 INFO: Analyzing C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\companion.py
+3778 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3808 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+3809 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+3978 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4017 INFO: Processing standard module hook 'hook-cv2.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+4605 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4799 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4878 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5423 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5550 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5604 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6263 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+6266 INFO: SetuptoolsInfo: initializing cached setuptools info...
+7398 INFO: Processing module hooks (post-graph stage)...
+7437 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7444 INFO: Performing binary vs. data reclassification (945 entries)
+7544 INFO: Looking for ctypes DLLs
+7568 INFO: Analyzing run-time hooks ...
+7569 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+7571 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+7574 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+7576 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+7589 INFO: Creating base_library.zip...
+7600 INFO: Looking for dynamic libraries
+8235 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+8235 INFO: Extra DLL search directories (PATH): ['C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\BarcodeEdition\\build\\venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+8765 INFO: Warnings written to C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\warn-CockpitQR.txt
+8785 INFO: Graph cross-reference written to C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\xref-CockpitQR.html
+8817 INFO: checking PYZ
+8826 INFO: Building because C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodePOC\measure_pose.py changed
+8826 INFO: Building PYZ (ZlibArchive) C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\PYZ-00.pyz
+9112 INFO: Building PYZ (ZlibArchive) C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\PYZ-00.pyz completed successfully.
+9123 INFO: checking PKG
+9124 INFO: Building because C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\PYZ-00.pyz changed
+9124 INFO: Building PKG (CArchive) CockpitQR.pkg
+9142 INFO: Building PKG (CArchive) CockpitQR.pkg completed successfully.
+9143 INFO: Bootloader C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+9143 INFO: checking EXE
+9144 INFO: Rebuilding EXE-00.toc because pkg is more recent
+9144 INFO: Building EXE from EXE-00.toc
+9145 INFO: Copying bootloader EXE to C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\pyi-work\CockpitQR\CockpitQR.exe
+9156 INFO: Copying icon to EXE
+9165 INFO: Copying 0 resources to EXE
+9165 INFO: Embedding manifest in EXE
+9176 INFO: Appending PKG archive to EXE
+9179 INFO: Fixing EXE headers
+9292 INFO: Building EXE from EXE-00.toc completed successfully.
+9296 INFO: checking COLLECT
+9320 INFO: Removing dir C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\packed\CockpitQR
+9471 INFO: Building COLLECT COLLECT-00.toc
+10397 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+10408 INFO: Build complete! The results are available in: C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\BarcodeEdition\build\packed
+launcher.cpp

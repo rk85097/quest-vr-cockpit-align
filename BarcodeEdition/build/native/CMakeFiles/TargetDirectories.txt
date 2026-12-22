@@ -1,0 +1,9 @@
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/CockpitAlignQRLayer.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/CockpitSimClient.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/SeatTrial.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/StageCapture.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/FocusWatch.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/AlignmentTests.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/RUN_TESTS.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/ALL_BUILD.dir
+C:/Users/krone/OneDrive/Desktop/MSFS 2024/CockpitAlignTool/BarcodeEdition/build/native/CMakeFiles/ZERO_CHECK.dir

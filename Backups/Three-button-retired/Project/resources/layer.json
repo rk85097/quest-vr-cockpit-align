@@ -1,0 +1,11 @@
+{
+  "file_format_version": "1.0.0",
+  "api_layer": {
+    "name": "XR_APILAYER_NOVENDOR_vr_cockpit_align",
+    "library_path": "@LAYER@",
+    "api_version": "1.1",
+    "implementation_version": "1",
+    "description": "VR Cockpit Align",
+    "disable_environment": "DISABLE_VR_COCKPIT_ALIGN"
+  }
+}

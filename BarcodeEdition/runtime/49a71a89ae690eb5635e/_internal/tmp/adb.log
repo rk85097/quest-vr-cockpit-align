@@ -1,0 +1,8 @@
+--- adb starting (pid 12148) ---
+12-03 09:50:25.067 12148 12764 I adb     : main.cpp:65 Android Debug Bridge version 1.0.41
+12-03 09:50:25.067 12148 12764 I adb     : main.cpp:65 Version 37.0.3-16887417
+12-03 09:50:25.067 12148 12764 I adb     : main.cpp:65 Installed as C:\Users\krone\OneDrive\Desktop\MSFS 2024\CockpitAlignTool\BarcodeEdition\runtime\49a71a89ae690eb5635e\_internal\tools\adb\adb.exe
+12-03 09:50:25.067 12148 12764 I adb     : main.cpp:65 Running on Windows 10.0.26300
+12-03 09:50:25.067 12148 12764 I adb     : main.cpp:65 
+12-03 10:26:58.818 12148  7940 E adb     : adb_usb_connection.cpp:52 AdbUsbConnection: terminated (data): No error
+12-03 10:26:58.818 12148  7940 I adb     : transport.cpp:1226 2G0YC1ZF7L0LFD: connection terminated: read failed

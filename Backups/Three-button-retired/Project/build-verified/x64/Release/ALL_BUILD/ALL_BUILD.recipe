@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\x64\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\AlignmentTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitAlignLayer.dll</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitSimClient.dll</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\PackageTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\UiTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\VRCockpitAlign.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\WorkflowTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\x64\Release\ALL_BUILD</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

@@ -1,0 +1,87 @@
+Start testing: Nov 30 12:51 Jerusalem Standard Time
+----------------------------------------------------------
+1/5 Testing: toolbar
+1/5 Test: toolbar
+Command: "C:/nvm4w/nodejs/node.exe" "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/tests/panel.cjs"
+Directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+"toolbar" start time: Nov 30 12:51 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+Packaged files, confirmations, duplicate suppression, dropped replies and visibility lifecycle passed.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"toolbar" end time: Nov 30 12:51 Jerusalem Standard Time
+"toolbar" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: alignment
+2/5 Test: alignment
+Command: "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/AlignmentTests.exe"
+Directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+"alignment" start time: Nov 30 12:51 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+Transparent fake-frame incremental ms, median 0.00019375, p95 0.000545312, p99 0.00128906 (1000 paired batches x 64).
+Paired fake-frame incremental ms, median 0.0006375, p95 0.00127969, p99 0.00283125 (1000 paired batches x 64).
+12113 checks passed
+<end of output>
+Test time =   0.72 sec
+----------------------------------------------------------
+Test Passed.
+"alignment" end time: Nov 30 12:51 Jerusalem Standard Time
+"alignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: workflow
+3/5 Test: workflow
+Command: "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/WorkflowTests.exe"
+Directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+"workflow" start time: Nov 30 12:51 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+5170 workflow and real local IPC checks passed; simulator and XR downstream are test doubles.
+<end of output>
+Test time =   5.72 sec
+----------------------------------------------------------
+Test Passed.
+"workflow" end time: Nov 30 12:51 Jerusalem Standard Time
+"workflow" time elapsed: 00:00:05
+----------------------------------------------------------
+
+4/5 Testing: desktop
+4/5 Test: desktop
+Command: "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/UiTests.exe" "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/VRCockpitAlign.exe" "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/ui-test-Debug"
+Directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+"desktop" start time: Nov 30 12:51 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+Workspace preview working set 17432 KiB, CPU 0 us over 2.1 s (one idle observation).
+PASS native EXE launch, wizard, absent-hardware gate, embedded help, exit.
+<end of output>
+Test time =   2.52 sec
+----------------------------------------------------------
+Test Passed.
+"desktop" end time: Nov 30 12:51 Jerusalem Standard Time
+"desktop" time elapsed: 00:00:02
+----------------------------------------------------------
+
+5/5 Testing: installer
+5/5 Test: installer
+Command: "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/PackageTests.exe" "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/Debug/VRCockpitAlign.exe" "C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug/install-test-Debug"
+Directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-debug
+"installer" start time: Nov 30 12:51 Jerusalem Standard Time
+Output:
+----------------------------------------------------------
+Simulator "E:\\Steam\\steamapps\\common\\Limitless\\FlightSimulator2024.exe" 1.9.24.0, loader 1.1.43.0, private HKCU discovery yes
+PASS actual Windows APIs, isolated HKCU/HKLM files, fresh install, enable, disable, repair, mapped DLL protection, upgrade, uninstall.
+<end of output>
+Test time =   0.90 sec
+----------------------------------------------------------
+Test Passed.
+"installer" end time: Nov 30 12:51 Jerusalem Standard Time
+"installer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 12:51 Jerusalem Standard Time

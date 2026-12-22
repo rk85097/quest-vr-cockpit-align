@@ -1,0 +1,14 @@
+{
+  "Software\\Khronos\\OpenXR\\1\\ApiLayers\\Implicit": {
+    "C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\workspace-install\\1.0\\layer.json": 0
+  },
+  "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\VRCockpitAlign": {
+    "DisplayIcon": "C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\workspace-install\\1.0\\VRCockpitAlign.exe",
+    "DisplayName": "VR Cockpit Align",
+    "DisplayVersion": "1.0",
+    "UninstallString": "\"C:\\Users\\krone\\OneDrive\\Desktop\\CockpitAlignTool\\workspace-install\\1.0\\VRCockpitAlign.exe\" --uninstall"
+  },
+  "Software\\VRCockpitAlign": {
+    "Simulator": "E:\\Steam\\steamapps\\common\\Limitless\\FlightSimulator2024.exe"
+  }
+}

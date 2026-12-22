@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\tests\workflow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9FB3C525-383F-3FB7-B5ED-9800B8C80893}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

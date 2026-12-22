@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.cockpitalign.qrtest" android:versionCode="9" android:versionName="0.9">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="horizonos.permission.HEADSET_CAMERA"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <application android:label="Cockpit QR Test" android:allowBackup="false" android:debuggable="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".ReaderActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <service android:name=".ReaderService" android:foregroundServiceType="camera" android:exported="false"/>
+        <receiver android:name=".VoiceCue" android:exported="true" android:permission="android.permission.DUMP"/>
+    </application>
+</manifest>

@@ -1,0 +1,58 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The CXX compiler identification is MSVC 19.44.35211.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+MSBuild version 17.14.14+a129329f1 for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  tests.cpp
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  ui.cpp
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  package.cpp
+  layer.cpp
+  simclient.cpp
+  workflow.cpp
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitSimClient.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitSimClient.exp
+  CockpitSimClient.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitSimClient.dll
+  UiTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\UiTests.exe
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitAlignLayer.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/CockpitAlignLayer.exp
+  CockpitAlignLayer.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\CockpitAlignLayer.dll
+  Generating package/Release/payload.rc
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+  main.cpp
+     Creating library C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/AlignmentTests.lib and object C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified/Release/AlignmentTests.exp
+  AlignmentTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\AlignmentTests.exe
+  PackageTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\PackageTests.exe
+  WorkflowTests.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\WorkflowTests.exe
+  VRCockpitAlign.vcxproj -> C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-verified\Release\VRCockpitAlign.exe
+  Building Custom Rule C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/CMakeLists.txt
+Internal ctest changing into directory: C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+Test project C:/Users/krone/OneDrive/Desktop/CockpitAlignTool/build-verified
+    Start 1: alignment
+1/4 Test #1: alignment ........................   Passed    0.14 sec
+    Start 2: workflow
+2/4 Test #2: workflow .........................   Passed    0.14 sec
+    Start 3: desktop
+3/4 Test #3: desktop ..........................   Passed    2.25 sec
+    Start 4: installer
+4/4 Test #4: installer ........................   Passed    0.33 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   2.87 sec
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          94971DA83FBB9EABC5430072995C3C9AFE6F97407B052CC79DF488CEB77DBD57       C:\Users\krone\OneDrive\Desktop\…
+

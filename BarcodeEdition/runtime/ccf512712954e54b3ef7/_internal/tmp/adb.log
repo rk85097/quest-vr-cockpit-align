@@ -1,0 +1,24 @@
+--- adb starting (pid 27944) ---
+12-15 22:49:08.408 27944 27528 I adb     : main.cpp:65 Android Debug Bridge version 1.0.41
+12-15 22:49:08.408 27944 27528 I adb     : main.cpp:65 Version 37.0.3-16887417
+12-15 22:49:08.408 27944 27528 I adb     : main.cpp:65 Installed as C:\Users\krone\OneDrive\Desktop\MSFS 2024\CockpitAlignTool\BarcodeEdition\runtime\ccf512712954e54b3ef7\_internal\tools\adb\adb.exe
+12-15 22:49:08.408 27944 27528 I adb     : main.cpp:65 Running on Windows 10.0.26300
+12-15 22:49:08.408 27944 27528 I adb     : main.cpp:65 
+12-16 00:55:23.951 27944 18472 E adb     : adb_usb_connection.cpp:52 AdbUsbConnection: terminated (data): No error
+12-16 00:55:23.951 27944 18472 I adb     : transport.cpp:1226 2G0YC1ZF7L0LFD: connection terminated: read failed
+--- adb starting (pid 23996) ---
+12-18 22:48:34.234 23996 24552 I adb     : main.cpp:65 Android Debug Bridge version 1.0.41
+12-18 22:48:34.234 23996 24552 I adb     : main.cpp:65 Version 37.0.3-16887417
+12-18 22:48:34.234 23996 24552 I adb     : main.cpp:65 Installed as C:\Users\krone\OneDrive\Desktop\MSFS 2024\CockpitAlignTool\BarcodeEdition\runtime\ccf512712954e54b3ef7\_internal\tools\adb\adb.exe
+12-18 22:48:34.234 23996 24552 I adb     : main.cpp:65 Running on Windows 10.0.26300
+12-18 22:48:34.234 23996 24552 I adb     : main.cpp:65 
+12-19 00:53:28.682 23996 10436 E adb     : adb_usb_connection.cpp:52 AdbUsbConnection: terminated (data): No error
+12-19 00:53:28.682 23996 10436 I adb     : transport.cpp:1226 2G0YC1ZF7L0LFD: connection terminated: read failed
+--- adb starting (pid 19496) ---
+12-21 22:54:15.387 19496 26912 I adb     : main.cpp:65 Android Debug Bridge version 1.0.41
+12-21 22:54:15.387 19496 26912 I adb     : main.cpp:65 Version 37.0.3-16887417
+12-21 22:54:15.387 19496 26912 I adb     : main.cpp:65 Installed as C:\Users\krone\OneDrive\Desktop\MSFS 2024\CockpitAlignTool\BarcodeEdition\runtime\ccf512712954e54b3ef7\_internal\tools\adb\adb.exe
+12-21 22:54:15.387 19496 26912 I adb     : main.cpp:65 Running on Windows 10.0.26300
+12-21 22:54:15.387 19496 26912 I adb     : main.cpp:65 
+12-22 00:26:18.891 19496 11464 E adb     : adb_usb_connection.cpp:52 AdbUsbConnection: terminated (data): No error
+12-22 00:26:18.891 19496 11464 I adb     : transport.cpp:1226 2G0YC1ZF7L0LFD: connection terminated: read failed

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SimBase.Document Type="InGamePanels" version="1,0">
+  <Filename>InGamePanel_BetterReplay.spb</Filename>
+  <InGamePanels.InGamePanelDefinition id="PANEL_BETTERREPLAY" Name="Better Replay" url="html_ui/InGamePanels/BetterReplayPanel/BetterReplayPanel.html" icon="ICON_TOOLBAR_BETTERREPLAY" resizeDirections="Both" minWidth="30.000" minHeight="40.000" defaultWidth="36.000" defaultHeight="62.000" defaultTop="12.000" defaultRight="2.000" buttonVisible="true" />
+</SimBase.Document>

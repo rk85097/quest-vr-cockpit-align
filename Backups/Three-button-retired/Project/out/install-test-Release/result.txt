@@ -1,0 +1,1 @@
+PASS fresh install, repair, upgrade preservation, mapped DLL, disable, startup and uninstall in isolated registry adapter.

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SimBase.Document Type="InGamePanels" version="1,0">
+  <Filename>InGamePanel_VRCockpitAlignQR.spb</Filename>
+  <InGamePanels.InGamePanelDefinition id="PANEL_VR_COCKPIT_ALIGN_QR" Name="VR Cockpit Align QR" url="html_ui/InGamePanels/VRCockpitAlignQR/Panel.html" icon="ICON_TOOLBAR_VR_COCKPIT_QR" resizeDirections="Both" minWidth="32" minHeight="36" defaultWidth="45" defaultHeight="66" defaultTop="12" defaultRight="3" buttonVisible="true" />
+</SimBase.Document>

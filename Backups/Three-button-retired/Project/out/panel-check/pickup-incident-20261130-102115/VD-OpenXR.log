@@ -1,0 +1,28 @@
+2026-11-30 10:16:57 +0200: VirtualDesktopOpenXR - v1.1.0 (6da20fe478e331c05672243fd82a9a1500cd39f5) (C:\Program Files\Virtual Desktop Streamer\OpenXR)
+2026-11-30 10:16:57 +0200: Application: FS2024 (FlightSimulator2024.exe); Engine: Zouna
+2026-11-30 10:16:57 +0200: Application requests API version 1.1.43
+2026-11-30 10:16:57 +0200: Requested extension: XR_KHR_D3D12_enable
+2026-11-30 10:16:57 +0200: Requested extension: XR_KHR_composition_layer_depth
+2026-11-30 10:16:57 +0200: Requested extension: XR_KHR_win32_convert_performance_counter_time
+2026-11-30 10:16:57 +0200: Requested extension: XR_EXT_eye_gaze_interaction
+2026-11-30 10:16:57 +0200: Requested extension: XR_KHR_visibility_mask
+2026-11-30 10:16:57 +0200: Using Virtual Desktop runtime
+2026-11-30 10:16:57 +0200: Streamer: 1.34.25
+2026-11-30 10:16:57 +0200: OVR: 1.64.0
+2026-11-30 10:16:57 +0200: Device is: Meta Quest 3 (23)
+2026-11-30 10:16:57 +0200: Using Direct3D 12 on adapter: NVIDIA GeForce RTX 5090
+2026-11-30 10:16:57 +0200: Using D3D12 on adapter: NVIDIA GeForce RTX 5090
+2026-11-30 10:16:57 +0200: Application uses stage space
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/khr/simple_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/microsoft/motion_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/hp/mixed_reality_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/oculus/touch_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/htc/vive_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/valve/index_controller
+2026-11-30 10:16:57 +0200: Application suggests bindings for profile: /interaction_profiles/ext/eye_gaze_interaction
+2026-11-30 10:16:57 +0200: Recommended resolution: 3072x3264 (1.000 supersampling, 1.000 upscaling)
+2026-11-30 10:16:57 +0200: xrPathToString failed with XR_ERROR_PATH_INVALID
+2026-11-30 10:16:57 +0200: xrPathToString failed with XR_ERROR_PATH_INVALID
+2026-11-30 10:16:57 +0200: Application uses visibility mask
+2026-11-30 10:16:57 +0200: Inferred eye height: 1.322
+2026-11-30 10:16:57 +0200: Inferred eye height: 1.320

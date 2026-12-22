@@ -1,0 +1,64 @@
+{
+  "aircraftIdentity": "PMDG 737-800",
+  "application": "FS2024",
+  "autoAlign": true,
+  "baseline": "native-reset-reference-create",
+  "cameraIndex": 1,
+  "executableVersion": "1.9.24.0",
+  "frame": "STAGE",
+  "needsRecovery": false,
+  "physicallyVerified": true,
+  "quaternionOrder": "xyzw",
+  "referenceHead": {
+    "position": [
+      0.05096663534641266,
+      1.355592131614685,
+      0.006308405660092831
+    ],
+    "quaternion": [
+      0.0,
+      -0.32973554730415344,
+      0.0,
+      0.9440733194351196
+    ]
+  },
+  "rightTouchMount": null,
+  "runtimeBuild": 281479271677952,
+  "schemaVersion": 1,
+  "signature": 2,
+  "simBuild": "12.2.282174.999",
+  "strategy": "paired-stage",
+  "threeButtons": {
+    "positions": [
+      [
+        0.5125400424003601,
+        1.2097139358520508,
+        -0.17739330232143402
+      ],
+      [
+        0.4852874279022217,
+        0.7266819477081299,
+        -0.20281639695167542
+      ],
+      [
+        0.8720687627792358,
+        1.2077698707580566,
+        0.10424946248531342
+      ]
+    ],
+    "target": {
+      "position": [
+        0.04143509641289711,
+        1.3596665859222412,
+        0.001868748222477734
+      ],
+      "quaternion": [
+        0.0,
+        -0.3342205882072449,
+        0.0,
+        0.9424948692321777
+      ]
+    }
+  },
+  "verifiedUtc": "2026-11-30T10:29:57Z"
+}

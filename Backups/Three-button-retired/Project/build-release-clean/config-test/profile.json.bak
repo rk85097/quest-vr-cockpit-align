@@ -1,0 +1,46 @@
+{
+  "aircraftIdentity": "PMDG 737-800",
+  "application": "sim",
+  "autoAlign": false,
+  "baseline": "native-reset-reference-create",
+  "cameraIndex": 2,
+  "dockEachSession": false,
+  "dockReference": null,
+  "executableVersion": "1",
+  "frame": "STAGE",
+  "needsRecovery": false,
+  "originalReference": {
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "physicallyVerified": true,
+  "quaternionOrder": "xyzw",
+  "referenceHead": {
+    "position": [
+      0.5,
+      0.0,
+      0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "runtimeBuild": 12,
+  "schemaVersion": 1,
+  "signature": 2,
+  "simBuild": "1",
+  "strategy": "paired-stage",
+  "verifiedUtc": "test"
+}

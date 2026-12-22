@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\CMakeFiles\330ecd3a8f042de6fc2d926dacbd1fe1\package_exe.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\krone\OneDrive\Desktop\CockpitAlignTool\build-debug\CMakeFiles\package_exe" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{49D1630B-E54D-3960-AB5E-A07B236BA76F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
