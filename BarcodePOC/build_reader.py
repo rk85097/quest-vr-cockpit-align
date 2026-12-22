@@ -1,5 +1,6 @@
-"""Build the separate Quest QR test with the workspace-local Android tools."""
+"""Build and sign the Quest QR reader with a private local development key."""
 import os
+import hashlib
 from pathlib import Path
 import secrets
 import subprocess
@@ -12,10 +13,13 @@ out = root / "output"
 classes = build / "android-classes"
 for folder in (classes, out, root / "tmp"):
     folder.mkdir(parents=True, exist_ok=True)
-jdk = Path(os.environ.get("QR_TEST_JDK", "E:/Program Files/DataGrip 2024.3.3/jbr")) / "bin"
-bt = tools / "build-tools"
-android = tools / "platform/android.jar"
+jdk = Path(os.environ["JAVA_HOME"]) / "bin"
+sdk = Path(os.environ["ANDROID_HOME"])
+bt = sdk / "build-tools/34.0.0"
+android = sdk / "platforms/android-34/android.jar"
 zxing = tools / "zxing-core-3.5.3.jar"
+if hashlib.sha256(zxing.read_bytes()).hexdigest() != "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82":
+    raise SystemExit("Expected the official ZXing Core 3.5.3 JAR.")
 env = dict(os.environ, TEMP=str(root / "tmp"), TMP=str(root / "tmp"))
 vm = ["-XX:-UsePerfData", "-Djava.io.tmpdir=" + env["TMP"], "-Duser.home=" + str(build)]
 
@@ -42,6 +46,8 @@ with zipfile.ZipFile(build/"base.apk") as base, zipfile.ZipFile(build/"reader-de
 run(bt/"zipalign.exe", "-f", "4", build/"unsigned.apk", build/"aligned.apk")
 secret = build/"signing-password.local"
 key = build/"test-signing.p12"
+if secret.exists() != key.exists():
+    raise SystemExit("Restore both the private signing key and its password before building.")
 if not secret.exists():
     secret.write_text(secrets.token_hex(24), encoding="ascii")
 env["QR_TEST_KEYPASS"] = secret.read_text(encoding="ascii")

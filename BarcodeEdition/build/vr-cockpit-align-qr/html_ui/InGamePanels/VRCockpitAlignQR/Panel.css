@@ -1,8 +1,0 @@
-html, body, ingamepanel-vrcockpitalignqr, ingame-ui {display:block; height:100%; width:100%; margin:0}
-main {box-sizing:border-box; overflow:auto; height:100%; background:rgba(14,25,34,.96); color:white; padding:.55em; font:600 36px/1.25 "Segoe UI",Arial,sans-serif}
-#phase {font-size:1.35em}
-#message {margin:.5em 0 .8em}
-#controls {display:flex; flex-wrap:wrap; align-items:stretch}
-button {box-sizing:border-box; flex:1 1 43%; min-height:2.5em; margin:.15em; padding:.35em; font:inherit; color:white; background:#203f55; border:2px solid #86cbe6}
-button:hover,button:focus {background:#386982}
-button[hidden] {display:none}

@@ -1,6 +1,0 @@
-alignment 20 0.0357956
-workflow 20 0.28608
-desktop 20 0.125753
-installer 17 0.0530504
-toolbar 15 0.00368279
----

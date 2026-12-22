@@ -1,0 +1,5 @@
+# 64-bit CPython 3.11 on Windows
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+pyinstaller==6.16.0
+pyinstaller-hooks-contrib==2026.10

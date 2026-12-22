@@ -1,4 +1,4 @@
-"""Regression checks. All files are synthetic or read-only recordings; no headset commands."""
+"""Regression checks. Synthetic data only; no headset commands."""
 import copy
 import json
 import math
@@ -21,6 +21,14 @@ from qr_workflow import Workflow
 
 def pose(x,y,z,angle):
     return dict(position=[x,y,z],quaternion=[0,math.sin(angle/2),0,math.cos(angle/2)])
+
+
+def wall_poses():
+    before = {k: transform(yaw(a), xyz) for k, a, xyz in (
+        ("A", .15, [-.4, 1.4, -.95]), ("B", -1.2, [.5, 1.3, -.7]))}
+    move = transform(yaw(.83), [.4, -.02, -.2])
+    return {"before": {k: m.tolist() for k, m in before.items()},
+            "after": {k: (move @ m).tolist() for k, m in before.items()}}
 
 
 class FreshCalibration(unittest.TestCase):
@@ -59,8 +67,8 @@ class FreshCalibration(unittest.TestCase):
             with self.subTest(mutation=mutation), self.assertRaises(ValueError):
                 restore_plan(self.profile,ctx,walls)
 
-    def test_two_wall_fit_from_measured_card_poses(self):
-        poses=json.loads((here/"check_wall_poses.json").read_text())
+    def test_two_wall_fit_from_synthetic_card_poses(self):
+        poses=wall_poses()
         for prefix in ("before","after"):
             pair={k:dict(self.walls[k],card=poses[prefix][k]) for k in ("A","B")}
             ctx=dict(self.setup,epoch=list(map(int,pair["A"]["meta"][:5])))
@@ -178,11 +186,11 @@ class FreshCalibration(unittest.TestCase):
                 press()
                 self.assertIsNone(app.worker)
                 app.phase = "Ready"
-                with patch("hardware.native",side_effect=ValueError("Select the parked captain view")):
+                with patch("hardware.native",side_effect=ValueError("Select the cockpit pilot view")):
                     press()
                     finish()
                 voice.assert_not_called()
-                self.assertIn("parked captain view",app.message)
+                self.assertIn("cockpit pilot view",app.message)
                 self.assertEqual(app.phase,"Spacebar received")
                 self.assertEqual(cards,[])
                 press()
@@ -264,9 +272,9 @@ class FreshCalibration(unittest.TestCase):
         self.assertEqual(subprocess.run(args,env=env,capture_output=True).returncode,8)
 
     def test_full_window_optical_readings_restore_seat(self):
-        # Use measured wall transforms and generated camera observations: exercise the
+        # Use synthetic wall transforms and generated camera observations: exercise the
         # real planar solver, clock/pose matching, stability filters and final seat fit.
-        measured=json.loads((here/"check_wall_poses.json").read_text())
+        measured=wall_poses()
         first={k:dict(self.walls[k],card=measured["before"][k]) for k in "AB"}
         profile=candidate(self.setup,self.tuned,first)
         clock={k:dict(offset=0,rtt=8,host=h) for k,h in (("start",0),("end",5600))}

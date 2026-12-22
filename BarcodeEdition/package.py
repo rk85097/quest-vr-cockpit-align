@@ -12,7 +12,7 @@ def main():
     panel = build()
     work = HERE/"build"
     poc = ROOT/"BarcodePOC"
-    py = work/"venv/Scripts/python.exe"
+    py = Path(sys.executable)
     scratch = work/"tmp"
     scratch.mkdir(exist_ok=True)
     env=dict(os.environ,TEMP=str(scratch),TMP=str(scratch),PYTHONDONTWRITEBYTECODE="1",
@@ -23,10 +23,10 @@ def main():
           "--specpath",work,"--workpath",work/"pyi-work","--distpath",work/"packed","--paths",poc]
     for f in ("SeatTrial.exe","StageCapture.exe","FocusWatch.exe","CockpitSimClient.dll","CockpitAlignQRLayer.dll","Cockpit-QR-Test.apk"):
         args+=["--add-data",str(poc/"output"/f)+";output"]
-    for f in (poc/"output").glob("*140*.dll"):
-        args+=["--add-data",str(f)+";output"]
-    for f in (poc/"tools/adb").iterdir():
-        if f.is_file(): args+=["--add-data",str(f)+";tools/adb"]
+    for name in ("msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll"):
+        args+=["--add-data",str(Path(os.environ["QR_CRT"])/name)+";output"]
+    for name in ("adb.exe","AdbWinApi.dll","AdbWinUsbApi.dll","NOTICE.txt"):
+        args+=["--add-data",str(Path(os.environ["ANDROID_HOME"])/"platform-tools"/name)+";tools/adb"]
     for f in (work/(panel.name+".zip"), HERE/"QuickStart.md", HERE/"Install-QRLayer.ps1"):
         args+=["--add-data",str(f)+";docs"]
     run(*args,HERE/"companion.py")
@@ -38,8 +38,9 @@ def main():
     digest=hashlib.sha256(bundle.read_bytes()).hexdigest()[:20]
     (work/"bundle_id.h").write_text('#define BUNDLE_ID L"'+digest+'"\n')
     (work/"payload.rc").write_text('101 RCDATA "payload.zip"\n')
-    vs=Path(os.environ["ProgramFiles"])/"Microsoft Visual Studio/2022/Community/VC/Auxiliary/Build/vcvars64.bat"
-    cmd=(f'call "{vs}" >nul && rc /nologo /fo payload.res payload.rc && '
+    vs=Path(os.environ["QR_VS"])/"VC/Auxiliary/Build/vcvars64.bat"
+    env["QR_VCVARS"]=str(vs)
+    cmd=('call "%QR_VCVARS%" >nul && rc /nologo /fo payload.res payload.rc && '
          'cl /nologo /O2 /EHsc /MT /std:c++17 /DUNICODE /D_UNICODE /I. '
          '"..\\launcher.cpp" payload.res /Fe"Barcode Cockpit Align.exe" /link /SUBSYSTEM:WINDOWS shell32.lib user32.lib')
     script=work/"build-launcher.cmd"
